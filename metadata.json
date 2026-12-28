@@ -1,0 +1,6 @@
+{
+  "name": "Mari Mari Cultural Village",
+  "description": "Living Heritage of Sabah. Explore traditional homes, demonstrations, local flavours, cultural performances, schedules, tickets, and booking information for Mari Mari Cultural Village in Kionsom, Inanam, Sabah, Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
